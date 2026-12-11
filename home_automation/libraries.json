@@ -1,0 +1,20 @@
+
+{
+    "libraries": [
+      {
+        "name": "SinricPro",
+        "version": "3.5.2"
+      },
+      {
+        "name": "WebSockets",
+        "version": "2.7.1"
+      },
+      {
+        "git": "https://github.com/arduino-libraries/WiFi101.git"
+      },
+      {
+        "name": "DHT sensor library"
+      }
+    ]
+  }
+  

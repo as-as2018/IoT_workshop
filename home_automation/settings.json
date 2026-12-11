@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "Device": {
+      "allow": ["list", "create"],
+      "deny": []
+    },
+    "Credential": {
+      "allow": ["read"],
+      "deny": []
+    }
+  }
+}
